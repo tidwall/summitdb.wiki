@@ -24,6 +24,7 @@ It's recommended to use the <a href="http://redis.io/topics/rediscli">redis-cli<
 [EXPIRE](EXPIRE),
 [EXPIREAT](EXPIREAT),
 [FENCE](FENCE),
+[FENCEGET](FENCEGET),
 [FLUSHDB](FLUSHDB),
 [GET](GET), 
 [GETBIT](GETBIT), 
